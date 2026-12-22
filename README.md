@@ -1,3 +1,9 @@
+![make.fun bounty](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)
+![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/ajiprmna987-cpu/escape-room-game/rank.svg)
+![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/ajiprmna987-cpu/escape-room-game/reward.svg)
+
+Bounty: https://make.fun/bounty/best-escape-room-game-20261221-1600
+
 # The Clockmaker's Study
 
 A complete, original escape room game in one room, playable offline in a desktop
