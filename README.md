@@ -1,8 +1,8 @@
-![make.fun bounty](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)
-![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/ajiprmna987-cpu/escape-room-game/rank.svg)
-![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/ajiprmna987-cpu/escape-room-game/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/ajiprmna987-cpu/escape-room-game/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/ajiprmna987-cpu/escape-room-game/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
 
-Bounty: https://make.fun/bounty/best-escape-room-game-20261221-1600
+[Make the best escape room game on make.fun](https://make.fun/bounty/best-escape-room-game-20261221-1600)
 
 # The Clockmaker's Study
 
